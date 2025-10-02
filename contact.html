@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Page</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="header-left">
+      <h1>Layan Al-Malki</h1>
+      <p>Information Technology Student</p>
+    </div>
+    <nav>
+      <a href="index.html">CV</a>
+      <a href="schedule.html">Class Schedule</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <div class="wrapper">
+    <!-- LEFT SIDE -->
+    <div class="left-div">
+      <img src="Profilepic.png" alt="Profile Picture" class="profile-pic">
+      <section class="contact">
+        <h2>Contact</h2>
+        <p>Email: <a href="mailto:lalmalki0045@stu.kau.edu.sa">lalmalki0045@stu.kau.edu.sa</a></p>
+        <p>Phone: <a href="tel:+966123456789">+966556287162</a></p>
+        <div class="social-icons">
+          <a href="https://x.com/layanprofile" target="_blank"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="https://linkedin.com/layanprofile" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+        </div>
+      </section>
+    </div>
+
+    <!-- RIGHT SIDE -->
+    <div class="right-div">
+      <h2>Contact</h2>
+      <form action="https://webhook.site/89b4d930-99c6-45b5-9f00-ab172b9a4b9b" method="post" class="contact-form">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Email (Optional):</label>
+        <input type="email" id="email" name="email">
+
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" rows="10" required></textarea>
+
+        <p>Message Type:</p>
+<div class="radio-group">
+  <input type="radio" id="inquiry" name="type" value="inquiry" checked>
+  <label for="inquiry">Inquiry</label>
+
+  <input type="radio" id="complaint" name="type" value="complaint">
+  <label for="complaint">Complaint</label>
+</div>
+
+
+        <button type="submit">Send</button>
+      </form>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2025 Layan Al-Malki</p>
+  </footer>
+</body>
+</html>

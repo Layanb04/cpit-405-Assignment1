@@ -1,0 +1,295 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Courier New", monospace;
+  background: #f9f9f9 url('https://www.toptal.com/designers/subtlepatterns/uploads/ep_naturalwhite.png');
+  color: #222;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Header */
+header {
+  position: sticky;
+  top: 0; 
+  background: #aa8281;
+  color: white;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header-left {
+    display: flex;
+    align-items: center; 
+}
+header h1 {
+    margin-left: 130px;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+header p {
+    margin-left: 10px;
+    font-size: 0.9em;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+header nav {
+  background-color: #d6bfbe; 
+  padding: 8px 15px; 
+  margin-right: 70px;
+  border-radius: 6px; 
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+header nav a {
+  color: rgb(75, 35, 50);
+  margin-left: 30px;
+  background-color: transparent; 
+  text-decoration: none;
+  padding: 5px 0; 
+}
+
+header nav a:first-child {
+    margin-left: 0;
+}
+
+header nav a:hover {
+  color: #f7f2f5; 
+}
+
+
+
+/* Wrapper (Left + Right) */
+.wrapper {
+  display: flex;
+  flex: 1;
+  padding: 30px;
+  gap: 40px;
+}
+
+/* Left Div */
+.left-div {
+  width: 30%;
+  text-align: center;
+}
+.profile-pic {
+  width: 150px;
+  border-radius: 50%;
+  margin-bottom: 20px;
+  border: 2px solid transparent;
+  animation: borderColorChange 5s infinite;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+@keyframes borderColorChange {
+    0% { border-color: red; }
+    25% { border-color: orange; }
+    50% { border-color: yellow; }
+    75% { border-color: green; }
+    100% { border-color: red; }
+}
+
+.side-nav {
+  margin: 20px 0;
+  font-size: 20px;
+}
+
+.side-nav a {
+  display: block;
+  margin: 10px 0;
+  text-decoration: none;
+  color: rgb(121, 83, 93);
+}
+.side-nav a:hover {
+  background-color: rgb(170, 123, 123); 
+  color: #d8cdd2;
+}
+
+/* Contact */
+.contact {
+  margin-top: 20px;
+}
+.contact h2 {
+    border-bottom: 3px dashed #b4b4b4;
+    padding-bottom: 10px; 
+}
+.contact p {
+    padding-top: 20px;
+}
+.contact a {
+  color: blue;
+  text-decoration: none;
+}
+.contact a:hover {
+  background-color: rgb(218, 193, 193); 
+  color: #7453fc;
+}
+.social-icons {
+  margin-top: 15px;
+}
+.social-icons a {
+  margin: 0 8px;
+  font-size: 28px;
+  color: black;
+  transition: transform 0.3s, color 0.3s;
+}
+.social-icons a:hover {
+  transform: scale(1.2);
+  color: #7453fc;
+}
+
+/* Right Div */
+.right-div {
+  width: 60%;
+}
+.right-div h2 {
+  margin: 20px 0 10px;
+    border-bottom: 3px dashed #b4b4b4;
+    padding-bottom: 10px;
+    padding-top: 20px;
+}
+#about p.first::first-letter {
+  font-size: 200%;
+  font-weight: bold;
+  color: rgb(136, 62, 74);
+}
+#about p{
+    margin-bottom: 15px; 
+
+}
+
+
+/* Footer */
+footer {
+  background: #d6bfbe;
+  color: rgb(0, 0, 0);
+  text-align: center;
+  padding: 20px;
+  margin-top: auto;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .wrapper {
+    flex-direction: column;
+  }
+  .left-div, .right-div {
+    width: 100%;
+  }
+}
+
+/* Class Schedule Table */
+.schedule-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+.schedule-table th, .schedule-table td {
+  border: 1px solid #aaa;
+  padding: 10px;
+  text-align: center;
+}
+.schedule-table h2 {
+    border-bottom: 3px dashed #b4b4b4;
+    padding-bottom: 10px; 
+    padding-top: 20px;
+}
+.schedule-table th {
+  background-color: #333;
+  color: white;
+}
+.schedule-table tr {
+  background-color: #f7f0f0;
+}
+
+/* Courses I Took Table */
+.courses-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.courses-table th, .courses-table td {
+  border: 1px solid #aaa;
+  padding: 10px;
+  text-align: center;
+}
+
+/* Header style */
+.courses-table th {
+  background-color: #333;
+  color: white;
+}
+
+.courses-table tr {
+  background-color: #f0e6e6;
+}
+
+.courses-table tr:nth-child(odd) {
+  background-color: #f7f0f0;
+}
+
+/* Hover effects */
+.courses-table tr:nth-child(odd):hover {
+  background-color: #d1d0d0; 
+}
+
+.courses-table tr:nth-child(even):hover {
+  background-color: #d1bcbc; 
+}
+
+/* Contact Page Form */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 8px;
+  border: 1px solid #c29cab;
+  border-radius: 4px;
+  font-family: monospace;
+  font-size: 0.95em;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: 2px solid #d8acb3;
+}
+
+.contact-form button {
+  width: 150px;
+  padding: 10px;
+  background-color: #000000;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.contact-form button:hover {
+  background-color: #aa8281;
+  transition: background-color 0.3s ease-in-out;
+}
+
+.contact-form p {
+  margin: 0;
+}
+
+.contact-form .radio-group {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  margin-bottom: 15px;
+}
